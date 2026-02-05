@@ -1,0 +1,14 @@
+# SNP TEE PoC Dependencies
+# Python 3.10+
+
+# Cryptography primitives
+cryptography>=41.0.0
+
+# Ethereum-style signing (secp256k1)
+eth-keys>=0.4.0
+
+# Keccak hashing (for Ethereum compatibility)
+pycryptodome>=3.19.0
+
+# Fallback for secp256k1 if eth-keys unavailable
+ecdsa>=0.18.0

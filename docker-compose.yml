@@ -1,0 +1,24 @@
+# SNP TEE PoC - Docker Compose
+# 
+# Usage:
+#   docker-compose up --build
+#
+# For real SNP TEE testing (pass through SEV guest driver):
+#   docker-compose -f docker-compose.yml -f docker-compose.snp.yml up --build
+
+services:
+  tee-workload:
+    build: .
+    container_name: snp-tee-poc
+    environment:
+      - KMS_URL=http://localhost:8080
+      - KMS_PORT=8080
+      - MESSAGE=hello-world-snp-tee-poc
+      - KMS_SECRET=poc-kms-secret-key-12345
+      # Test wallet private key - NEVER use real keys!
+      - WALLET_PRIVATE_KEY=deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef
+    # For real SNP, uncomment these:
+    # devices:
+    #   - /dev/sev-guest:/dev/sev-guest
+    # security_opt:
+    #   - seccomp:unconfined

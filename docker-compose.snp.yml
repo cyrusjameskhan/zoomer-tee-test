@@ -1,0 +1,14 @@
+# SNP TEE PoC - Real SNP Hardware Override
+# 
+# Usage (with real SNP hardware):
+#   docker-compose -f docker-compose.yml -f docker-compose.snp.yml up --build
+
+services:
+  tee-workload:
+    devices:
+      - /dev/sev-guest:/dev/sev-guest
+    security_opt:
+      - seccomp:unconfined
+    # Optionally add capabilities if needed
+    # cap_add:
+    #   - SYS_ADMIN

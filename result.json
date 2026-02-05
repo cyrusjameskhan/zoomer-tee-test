@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "message": "hello-world-snp-tee-poc",
+  "message_hash": "0x50de4c5d5dcb6428ed3e12d7b85cc98ef07297fea2ed71dc551385e683a08015",
+  "signature": "0x8d92dbfe0a470205cb30fd62c3575cd7178e499980876d9ac3d9f98877e35c0063bb2211c7bc1b034cae789f4fd82092b399ddf1c2b9c851324b53311952e8aa00",
+  "public_key": "0xc6b754b20826eb925e052ee2c25285b162b51fdca732bcf67e39d647fb6830aeb651944a574a362082a77e3f2b5d9223eb54d7f2f76846522bf75f3bedb8178e",
+  "address": "0xC96aAa54E2d44c299564da76e1cD3184A2386B8D",
+  "attestation_nonce": "b389b0600b9a05dd1683ec77e3f9a2e642d473c2bdb50b1992062abb448d97dd"
+}
